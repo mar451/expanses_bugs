@@ -40,7 +40,10 @@ class _ExpansesState extends State<Expanses> {
   ];
     // 🐞 BUG 4: Missing setState
   void _addExpanses(Expansesmodel expanses) {
-    _registeredExpanses.add(expanses);
+    setState(() {
+       _registeredExpanses.add(expanses);
+    });
+   
   }
 
   void _removeExpanses(Expansesmodel expanses) {

@@ -22,10 +22,10 @@ class expansesItem extends StatelessWidget {
                 borderRadius: BorderRadius.circular(12),
               ),
               // 🐞 BUG: alawys icon money 
-              child: Icon(
-                Icons.money,
+                 child: Icon(
+            Icons.money,
                 color: Theme.of(context).colorScheme.primary,
-              ),
+            ),
             ),
 
             const SizedBox(width: 16),

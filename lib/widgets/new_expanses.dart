@@ -73,7 +73,10 @@ class _NewExpansesState extends State<NewExpanses> {
                         );
 
                         // 🐞 BUG 1: setState
-                        _selectedDate = pickdata;
+                        setState(() {
+                            _selectedDate = pickdata;
+                        });
+                      
                       },
                       icon: const Icon(Icons.calendar_month),
                     ),
@@ -114,7 +117,7 @@ class _NewExpansesState extends State<NewExpanses> {
                       enteredAmount != null && enteredAmount > 0;
 
                   if (_titlecontroller.text.trim().isEmpty ||
-                      amountisvalid ||
+                      !amountisvalid ||
                       _selectedDate == null) {
                     return;
                   }
@@ -132,7 +135,7 @@ class _NewExpansesState extends State<NewExpanses> {
                   Navigator.push(
                     context,
                     MaterialPageRoute(
-                      builder: (ctx) => const Scaffold(
+                      builder: (ctx) =>Scaffold(
                         body: Center(child: Text("Wrong Navigation 😅")),
                       ),
                     ),

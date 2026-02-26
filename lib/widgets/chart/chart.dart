@@ -54,7 +54,7 @@ class Chart extends StatelessWidget {
                     fill: bucket.totalAmount == 0
                         ? 0
                         // 🐞 BUG: wronge divesion 
-                        :maxTotalAmount / bucket.totalAmount,
+                        : bucket.totalAmount/maxTotalAmount,
                   ),
               ],
             ),
